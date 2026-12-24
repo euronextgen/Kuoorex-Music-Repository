@@ -1,6 +1,6 @@
 {
     "$schema": "http://json-schema.org/draft-07/schema#",
-    "$id": "https://kuoorex.com/schema/beat.schema.json",
+    "$id": "https://github.com/euronextgen/Kuoorex-Music-Repository/schema/beat.schema.json",
     "title": "Kuoorex Beat",
     "description": "Schema for a Kuoorex beat info.json file (v2.0)",
     "type": "object",

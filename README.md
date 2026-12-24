@@ -2,7 +2,7 @@
 
 **Free type beats you can use in your own songs, right now, no signup.** Dark trap, melodic trap and phonk-leaning instrumentals, produced by **Kuoorex**. Listen to the previews below, pick one, and email us to get the full free version.
 
-🎧 [YouTube](https://bit.ly/suscribekuoorex) · 🌐 [kuoorex.com](https://kuoorex.com) · 📧 kuoorexcontact@gmail.com
+🎧 [YouTube](https://bit.ly/suscribekuoorex) · 📧 kuoorexcontact@gmail.com
 
 ---
 
@@ -28,7 +28,7 @@ Want the beat without a tag, or full ownership? Paid options (lease / exclusive)
 | Lease WAV | €50 | No tag, studio quality · up to 10,000 streams · up to 5,000 units |
 | Exclusive | €300+ | Full rights, beat taken off the catalog, it's only yours |
 
-Full terms → [LICENSE_TIERS.md](LICENSE_TIERS.md) · Paid tiers via crypto at **[kuoorex.com](https://kuoorex.com)** (BTC, ETH, USDT, SOL, USDC).
+Full terms → [LICENSE_TIERS.md](LICENSE_TIERS.md) · To buy a paid tier, email **kuoorexcontact@gmail.com**.
 
 ---
 

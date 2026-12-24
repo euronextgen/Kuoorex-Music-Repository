@@ -16,14 +16,14 @@ This beat is available under the following tiers:
 | Lease WAV | €50 | WAV + MP3 without tag. Up to 10K streams, 5K units, 1 music video. |
 | Exclusive | €300+ | Full WAV, all rights transferred, beat removed from catalog. Negotiable. |
 
-Buy via crypto at **[kuoorex.com](https://kuoorex.com)** or contact below.
+To buy, email **kuoorexcontact@gmail.com** with the beat name and the tier.
 
 ---
 
 ## Links
 
 🎧 YouTube: [Listen here](https://youtu.be/ySpO82Nhkws)
-🌐 Full catalog: [kuoorex.com](https://kuoorex.com)
+🌐 Full catalog: [Kuoorex on GitHub](https://github.com/euronextgen/Kuoorex-Music-Repository)
 📧 Contact: kuoorexcontact@gmail.com
 
 ---

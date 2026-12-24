@@ -74,7 +74,7 @@ All beats produced and distributed by **Kuoorex** (kuoorexcontact@gmail.com).
 
 ## How to Buy
 
-Purchase via crypto at **[kuoorex.com](https://kuoorex.com)** — BTC, ETH, USDT, SOL, USDC accepted.
+To buy, email **kuoorexcontact@gmail.com** with the beat name and the tier.
 
 For Exclusive licenses or custom inquiries: **kuoorexcontact@gmail.com**
 
